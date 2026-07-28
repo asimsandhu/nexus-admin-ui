@@ -1,8 +1,8 @@
-<div align="center">
+﻿<div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=32&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Nexus+Admin+UI;React+%2B+Ant+Design+%2B+Web3;Production-Grade+Dashboard" alt="Nexus Admin UI" />
 
-# ⚡ Nexus Admin UI
+#  Nexus Admin UI
 
 ### A production-grade, Web3-integrated admin dashboard built with React 18, Ant Design 5, Redux Toolkit & Vite
 
@@ -13,13 +13,13 @@
 [![Web3](https://img.shields.io/badge/Web3-MeshSDK-F6851B?style=for-the-badge&logo=ethereum&logoColor=white)](https://meshjs.dev)
 [![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-[🚀 Live Demo](#) · [📖 Documentation](#architecture-overview) · [🐛 Report Bug](https://github.com/asimsandhu/nexus-admin-ui/issues) · [💡 Request Feature](https://github.com/asimsandhu/nexus-admin-ui/issues)
+[ Live Demo](#) · [ Documentation](#architecture-overview) · [ Report Bug](https://github.com/asimsandhu/nexus-admin-ui/issues) · [ Request Feature](https://github.com/asimsandhu/nexus-admin-ui/issues)
 
 </div>
 
 ---
 
-## 📸 Preview
+##  Preview
 
 > A fully-featured admin interface designed for SaaS platforms and Web3 applications.
 
@@ -30,7 +30,7 @@
 
 ---
 
-## 🎯 What This Project Solves
+##  What This Project Solves
 
 Modern SaaS and Web3 products need admin dashboards that are:
 - **Fast to load** — Vite's HMR and tree-shaking ensure sub-second page transitions
@@ -43,7 +43,7 @@ This project bridges the gap between a polished admin UI and the decentralised w
 
 ---
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 ```
 nexus-admin-ui/
@@ -71,37 +71,37 @@ nexus-admin-ui/
 
 ---
 
-## ✨ Feature Highlights
+##  Feature Highlights
 
-### 📊 Dashboard & Analytics
+###  Dashboard & Analytics
 - **KPI Summary Cards** — Revenue, Users, New Signups, Sales with trend indicators
 - **Interactive Charts** — Line charts for revenue trends, bar charts for weekly traffic
 - **Activity Timeline** — Real-time event feed with avatar, action, and timestamp
 - **Responsive Grid** — Ant Design's 24-column grid adapts from mobile to 4K displays
 
-### 💳 Billing & Transactions
+###  Billing & Transactions
 - **Transaction Table** — Sortable, filterable table with pagination and CSV export
 - **Invoice Cards** — Per-transaction detail view with status badges
 - **Payment Methods** — Saved card management UI
 
-### 👤 User & Profile Management
+###  User & Profile Management
 - **Profile Page** — Avatar upload, bio editing, social links
 - **Role Display** — Visual role/permission indicators
 - **Conversation History** — Recent activity log per user
 
-### 🔐 Authentication
+###  Authentication
 - **Sign In / Sign Up** — Ant Design Form with built-in validation rules
 - **Protected Routes** — Layout-level route guards
 - **Web3 Login** — Connect a Cardano wallet via MeshSDK as an alternative auth method
 
-### 🌐 Web3 Integration (Cardano / MeshSDK)
+###  Web3 Integration (Cardano / MeshSDK)
 - **Wallet Connect Button** — One-click connect for Nami, Eternl, Flint and other CIP-30 wallets
 - **Wallet State in Redux** — Connected address and balance stored globally, accessible from any page
 - **Graceful Fallback** — UI degrades cleanly when no Web3 wallet is present
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Purpose |
 |---|---|---|
@@ -116,7 +116,7 @@ nexus-admin-ui/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -158,7 +158,7 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Environment Variables
 
@@ -183,7 +183,7 @@ import Sidebar from '@/components/layout/Sidebar'
 
 ---
 
-## 🧩 Adding a New Page
+##  Adding a New Page
 
 1. Create `src/pages/YourPage.jsx`
 2. Add the route in `src/router.jsx`:
@@ -196,7 +196,7 @@ import YourPage from './pages/YourPage';
 
 ---
 
-## 📦 Deployment
+##  Deployment
 
 ### Vercel (Recommended)
 
@@ -229,7 +229,7 @@ EXPOSE 80
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 Contributions are what make open source great. Any contribution is **genuinely appreciated**.
 
@@ -243,24 +243,24 @@ Please follow [Conventional Commits](https://www.conventionalcommits.org/) for c
 
 ---
 
-## 📄 License
+##  License
 
 Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 ---
 
-## 👤 Author
+##  Author
 
 **Asim Masood (asimsandhu)**
 
 [![GitHub](https://img.shields.io/badge/GitHub-asimsandhu-181717?style=flat-square&logo=github)](https://github.com/asimsandhu)
 
-> Built with ❤️ and a lot of ☕ — feedback, stars, and PRs are always welcome.
+> Built with  and a lot of  — feedback, stars, and PRs are always welcome.
 
 ---
 
 <div align="center">
 
-⭐ **If this project helped you, please consider giving it a star — it keeps the motivation alive!** ⭐
+ **If this project helped you, please consider giving it a star — it keeps the motivation alive!** 
 
 </div>

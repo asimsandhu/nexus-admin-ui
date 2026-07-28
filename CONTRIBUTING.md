@@ -1,6 +1,6 @@
-# Contributing to Nexus Admin UI
+﻿# Contributing to Nexus Admin UI
 
-Thank you for your interest in contributing! 🎉
+Thank you for your interest in contributing! 
 
 ## Getting Started
 
